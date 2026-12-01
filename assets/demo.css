@@ -6,3 +6,5 @@ body { padding-top: var(--demo-h); }
 .header { top: var(--demo-h); }
 @media (max-width: 600px) { .demo-bandeau { font-size: 12px; } }
 @media print { .demo-bandeau { position: static; } body { padding-top: 0; } }
+/* Téléphone non cliquable dans la démo */
+[data-demo-tel], [data-demo-tel]:hover { cursor: default; transform: none; }
