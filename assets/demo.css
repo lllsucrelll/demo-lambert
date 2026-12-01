@@ -1,0 +1,8 @@
+/* Bandeau de démonstration (ajouté pour la version en ligne) */
+:root { --demo-h: 34px; }
+html { scroll-padding-top: calc(var(--demo-h) + 90px); }
+body { padding-top: var(--demo-h); }
+.demo-bandeau { position: fixed; top: 0; left: 0; right: 0; z-index: 200; height: var(--demo-h); display: flex; align-items: center; justify-content: center; padding: 0 12px; background: #ffd84d; color: #1a1a1a; font: 700 14px/1.2 system-ui, -apple-system, sans-serif; text-align: center; letter-spacing: 0; }
+.header { top: var(--demo-h); }
+@media (max-width: 600px) { .demo-bandeau { font-size: 12px; } }
+@media print { .demo-bandeau { position: static; } body { padding-top: 0; } }
